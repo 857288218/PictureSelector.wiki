@@ -1,4 +1,9 @@
-
+### 以下为新增api：
+.isAlbumFolderSortByTime(); 专辑列表是否按时间排序,默认按数量<br>
+.isPreviewSelectReturn(); 预览选中后是否返回相册，反选不返回相册<br>
+.canMaxSelectMaskItemPreview(); 当isMaxSelectEnabledMask=true时，禁选item是否能进入预览页<br>
+.canMaxSelectMaskItemClickCheck(); 当isMaxSelectEnabledMask=true时，禁选item是否能响应check事件<br>
+.maxSelectItemMaskColor(); 达到最大选择数禁选item蒙层颜色，优先使用该颜色，没设置maxSelectItemMaskColor则使用maxSelectColorFilterColor<br>
 ### 以下为原有api：
 .setSelectorUIStyle(); 设置相册主题<br>
 .setLanguage(); 设置相册语言<br>
