@@ -1,3 +1,61 @@
+### 以下为新增api<br>
+isDisplaySelectGallery; 相册页是否显示选择画廊<br>
+previewSelectNumTextSize; 预览页选择框中num字体大小<br>
+previewSelectNumTextColor; 预览页选择框中num字体颜色<br>
+selectMargin; BaseRecyclerMediaHolder中tvCheck margin，勾选View margin<br>
+selectCompleteBtnBackgroundResources; CompleteSelectView中ps_tv_complete选中背景<br>
+selectCompleteBtnNormalBackgroundResources; CompleteSelectView中ps_tv_complete默认背景<br>
+setSelectCompleteBtnSize(); 选择按钮(CompleteSelectView中ps_tv_complete)选中宽度和高度<br>
+setSelectCompleteBtnNormalSize(); 选择按钮(CompleteSelectView中ps_tv_complete)默认宽度和高度<br>
+isShowAdapterDurationDrawableLeft; videoItem或audioItem是否显示DrawableLeft<br>
+isShowAdapterCameraText; 是否显示拍照按钮文本<br>
+adapterGalleryBackgroundResource; 相册页画廊背景色<br>
+adapterPreviewGalleryVideoItemIconResource、adapterGalleryVideoItemIconResource; 画廊选中视频icon资源<br>
+isShowAdapterPreviewGalleryVideoItemIcon、isShowAdapterGalleryVideoItemIcon; 画廊是否显示选中视频中间播放icon<br>
+isShowAdapterPreviewGalleryVideoItemDuration、isShowAdapterGalleryVideoItemDuration; 画廊是否显示选中视频时长<br>
+adapterPreviewGalleryVideoItemDurationTextSize、adapterGalleryVideoItemDurationTextSize; 画廊视频时长文字大小<br>
+adapterPreviewGalleryVideoItemDurationTextColor、adapterGalleryVideoItemDurationTextColor; 画廊视频时长文字颜色<br>
+adapterPreviewGalleryVideoItemDurationBgRes、adapterGalleryVideoItemDurationBgRes; 画廊视频时长文字背景资源<br>
+adapterGalleryImageSize; 相册页画廊item大小<br>
+adapterPreviewGalleryItemLongClickVibrator、adapterGalleryItemLongClickVibrator; 画廊item长按时是否震动<br>
+adapterPreviewGalleryItemMovementAlpha、adapterGalleryItemMovementAlpha; 画廊item拖动时透明度<br>
+adapterPreviewGalleryItemScale、adapterGalleryItemScale; 画廊item拖动时放大倍数<br>
+isShowAdapterPreviewGalleryItemDelete、isShowAdapterGalleryItemDelete; 画廊是否显示右上角删除icon<br>
+adapterPreviewGalleryPaddingLeft、adapterGalleryItemPaddingLeft; 画廊PaddingLeft<br>
+adapterPreviewGalleryPaddingRight、adapterGalleryPaddingRight; 画廊paddingRight<br>
+adapterPreviewGalleryItemLeftSpace、adapterGalleryItemLeftSpace; 画廊item LeftSpace<br>
+adapterPreviewGalleryItemRightSpace、adapterGalleryItemRightSpace; 画廊item RightSpace<br>
+adapterPreviewGalleryItemTopSpace、adapterGalleryItemTopSpace; 画廊item TopSpace<br>
+adapterPreviewGalleryItemBottomSpace、adapterGalleryItemBottomSpace; 画廊item BottomSpace<br>
+adapterDurationTextMarginBottom; 相册item中时长文字MarginBottom<br>
+adapterDurationTextMarginEnd; 相册item中时长文字MarginEnd<br>
+
+isShowBottomPreviewBtn; 是否显示BottomNavBar预览按钮<br>
+isSelectedShowBottomNavBar; 是否选中item后再显示bottomNavBar<br>
+isSelectedShowBottomNavBarAnim; isSelectedShowBottomNavBar=true时是否从底向上出现，如果有画廊则其也从底向上出现。preview页暂不支持<br>
+selectedShowBottomNavBarAnimDuration; isSelectedShowBottomNavBarAnim=true时从底向上动画时长<br>
+isShowPreviewBottomNavBar; 是否展示预览页BottomNavBar<br>
+isShowBottomNotice; 是否显示BottomNavBar提醒文字<br>
+isShowPreviewBottomNotice; 预览页是否显示BottomNavBar提醒文字<br>
+bottomNoticeTextColor; BottomNavBar提醒文字颜色<br>
+bottomNoticeTextSize; BottomNavBar左边提醒文字大小<br>
+bottomNoticeText; BottomNavBar提醒文本<br>
+
+titleLeftBackMarginStart; 标题栏左边关闭按钮MarginStart<br>
+titleLeftBackPadding; 标题栏左边关闭按钮Padding<br>
+
+albumBackgroundColor; 专辑列表背景色<br>
+albumAdapterItemShowSubtitle; 专辑是否显示副标题<br>
+albumAdapterItemSubtitleSize; 专辑副标题字体大小<br>
+albumAdapterItemSubtitleColor; 专辑副标题字体色值<br>
+albumAdapterItemTitleMarginStart; 专辑名称距离图片左边距<br>
+albumHeightPercent; 专辑高度占屏幕高度百分比<br>
+albumAdapterItemCoverSize; 专辑封面图大小<br>
+albumAdapterItemPadding; 专辑itemView Padding<br>
+albumAdapterItemShowSelectTag; 专辑是否显示有选中红点<br>
+albumShowTopDivider; 专辑是否显示顶部线条<br>
+albumTopDividerColor; 专辑顶部线条颜色<br>
+
 ### 以下为原有api <br>
 setStatusBarColor 状态栏背景色<br>
 setNavigationBarColor 导航栏的颜色<br>
