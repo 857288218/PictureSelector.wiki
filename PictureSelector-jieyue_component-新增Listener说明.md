@@ -1,3 +1,3 @@
-setOnOpenCameraClickInterceptorListener; 拦截相册Camera item点击事件，返回true代表消费该事件不再走库中逻辑<br>
-OnBottomNavBarSelectedChangeListener; BottomNavBar SelectedChange监听，可以根据需要改变BottomNavBar<br>
-OnCompleteSelectViewSelectedChangeListener; CompleteSelectView监听SelectedChange<br>
+setOnOpenCameraClickInterceptorListener; 拦截相册Camera item点击事件，返回true代表消费该事件不再走库中逻辑 <br>
+OnBottomNavBarSelectedChangeListener; BottomNavBar SelectedChange监听，可以根据需要改变BottomNavBar <br>
+OnCompleteSelectViewSelectedChangeListener; CompleteSelectView监听SelectedChange <br>
