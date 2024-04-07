@@ -4,6 +4,8 @@
 .canMaxSelectMaskItemPreview(); 当isMaxSelectEnabledMask=true时，禁选item是否能进入预览页<br>
 .canMaxSelectMaskItemClickCheck(); 当isMaxSelectEnabledMask=true时，禁选item是否能响应check事件<br>
 .maxSelectItemMaskColor(); 达到最大选择数禁选item蒙层颜色，优先使用该颜色，没设置maxSelectItemMaskColor则使用maxSelectColorFilterColor<br>
+.isCameraResultAutoSelect(); 相机拍照/视频后的结果是否回到相册页自动选择 <br>
+.isInsertCameraResult(); 相机拍照/视频后的结果回到相册页是否自动插入相册 <br>
 ### 以下为原有api：
 .setSelectorUIStyle(); 设置相册主题<br>
 .setLanguage(); 设置相册语言<br>
