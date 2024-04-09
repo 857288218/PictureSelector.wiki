@@ -2,6 +2,7 @@
 isDisplaySelectGallery; 相册页是否显示选择画廊<br>
 previewSelectNumTextSize; 预览页选择框中num字体大小<br>
 previewSelectNumTextColor; 预览页选择框中num字体颜色<br>
+isShowPreviewSelect; 预览页是否显示勾选按钮<br>
 selectMargin; BaseRecyclerMediaHolder中tvCheck margin，勾选View margin<br>
 selectCompleteBtnBackgroundResources; CompleteSelectView中ps_tv_complete选中背景<br>
 selectCompleteBtnNormalBackgroundResources; CompleteSelectView中ps_tv_complete默认背景<br>
