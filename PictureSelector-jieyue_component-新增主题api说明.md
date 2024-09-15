@@ -3,6 +3,7 @@ isDisplaySelectGallery; 相册页是否显示选择画廊<br>
 previewSelectNumTextSize; 预览页选择框中num字体大小<br>
 previewSelectNumTextColor; 预览页选择框中num字体颜色<br>
 isShowPreviewSelect; 预览页是否显示勾选按钮<br>
+isPreviewFullScreenModeClickExit; isPreviewFullScreenMode = true时单击图片是否退出，默认单击图片隐藏topBar和bottomBar<br>
 selectMargin; BaseRecyclerMediaHolder中tvCheck margin，勾选View margin<br>
 selectCompleteBtnBackgroundResources; CompleteSelectView中ps_tv_complete选中背景<br>
 selectCompleteBtnNormalBackgroundResources; CompleteSelectView中ps_tv_complete默认背景<br>
@@ -63,6 +64,7 @@ setNavigationBarColor 导航栏的颜色<br>
 setStatusBarFontColor 状态栏字体颜色<br>
 isSelectNumberStyle  是否显示选择数量排号模式<br>
 isPreviewSelectNumberStyle 预览页勾选样式是否使用数量类型<br>
+isPreviewFullScreenMode 是否开启预览图片全屏效果，预览图片会填充到状态栏且单击图片会隐藏topBar和bottomBar<br>
 isCompleteSelectRelativeTop 完成按钮从底部放在右上角<br>
 isPreviewSelectRelativeBottom 预览页选择按钮从顶部放在右下角<br>
 isPreviewDisplaySelectGallery 预览页是否显示选择画廊<br>
